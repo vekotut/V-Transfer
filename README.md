@@ -6,11 +6,13 @@ Send files between Windows PCs, Android phones, or between Windows and Android i
 
 ## Download
 
-<p><a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc1/V-Transfer_Setup_Windows_x64_0.2.7-RC1.exe"><img src="assets/download-windows-dark.svg" alt="Download Windows installer (EXE)" width="244"></a> <a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc1/V-Transfer_0.2.7-RC1.apk"><img src="assets/download-android-dark.svg" alt="Download Android installer (APK)" width="244"></a> <img src="assets/download-linux.svg" alt="Linux: In development" width="244"></p>
+<p><a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc4/V-Transfer_Setup_Windows_x64_0.2.7-RC4.exe"><img src="assets/download-windows-rc4.svg" alt="Download Windows installer (EXE)" width="244"></a> <a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc4/V-Transfer_0.2.7-RC4.apk"><img src="assets/download-android-rc4.svg" alt="Download Android installer (APK)" width="244"></a> <img src="assets/download-linux.svg" alt="Linux: In development" width="244"></p>
 
 Windows 10/11 (64-bit) · Android 12 and newer.
 
-Version 0.2.7 RC1 is a pre-release build for testing. Linux support is in development.
+Version 0.2.7 RC4 is a pre-release build for testing. Linux support is in development.
+
+Supports 13 interface languages with automatic detection and manual language selection.
 
 ### Installation and security
 
