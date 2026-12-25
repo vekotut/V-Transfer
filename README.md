@@ -12,6 +12,12 @@ Windows 10/11 (64-bit) · Android 12 and newer.
 
 Version 0.2.7 RC1 is a pre-release build for testing. Linux support is in development.
 
+### Installation and security
+
+Release builds are reviewed for security and tested before distribution. The Windows installer is not yet digitally signed, so SmartScreen may show an unrecognized app warning. The Android APK is signed by the developer but distributed outside Google Play, so Play Protect may ask to scan it.
+
+These prompts do not by themselves mean the app contains malware. Download installers only from this repository. Keep your security protection enabled; if it reports a specific threat or blocks the app as unsafe, do not install it.
+
 ## Screenshots
 
 | Windows | Android |
