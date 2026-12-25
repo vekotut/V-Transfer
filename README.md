@@ -6,9 +6,9 @@ Send files between Windows PCs, Android phones, or between Windows and Android i
 
 ## Download
 
-<a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc1/V-Transfer_Setup_Windows_x64_0.2.7-RC1.exe"><img src="assets/windows.svg" alt="Windows" width="34" height="34" align="absmiddle"> <b>Download for Windows (EXE)</b></a> — Windows 10/11 (64-bit)
+<p><a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc1/V-Transfer_Setup_Windows_x64_0.2.7-RC1.exe"><img src="assets/download-windows.svg" alt="Download Windows installer (EXE)" width="244"></a> <a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc1/V-Transfer_0.2.7-RC1.apk"><img src="assets/download-android.svg" alt="Download Android installer (APK)" width="244"></a> <img src="assets/download-linux.svg" alt="Linux: In development" width="244"></p>
 
-<a href="https://github.com/vekotut/V-Transfer/releases/download/v0.2.7-rc1/V-Transfer_0.2.7-RC1.apk"><img src="assets/android.svg" alt="Android" width="34" height="34" align="absmiddle"> <b>Download for Android (APK)</b></a> — Android 12 and newer
+Windows 10/11 (64-bit) · Android 12 and newer.
 
 Version 0.2.7 RC1 is a pre-release build for testing. Linux support is in development.
 
